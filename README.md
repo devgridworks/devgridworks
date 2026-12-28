@@ -15,8 +15,7 @@ Websites · Minecraft Plugins & Skripts · Roblox Scripts (Luau) · Discord Bots
 ## Featured Work
 | Project | What It Does | Status |
 | :--- | :--- | :--- |
-| `[repo-name-1]` | `[one honest line on what it solves]` | Demo / Code |
-| `[repo-name-2]` | `[one honest line on what it solves]` | Demo / Code |
+
 
 ## Contact
-- Discord: `gridworks` (or server invite)
+- Discord: `gridworksdev` 
